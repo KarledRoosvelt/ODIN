@@ -1,0 +1,9 @@
+product_id,asset_class,product_name,market
+P001,Equity,Stock,Euronext
+P002,Fixed Income,Government Bond,Bond Market
+P003,FX,FX Spot,FX Market
+P004,Derivatives,Option,Derivatives Market
+P005,Fixed Income,Corporate Bond,Bond Market
+P006,Equity,ETF,ETF Market
+P007,Commodities,Gold Swap,Commodities
+P008,Fixed Income,Repo,Money Market

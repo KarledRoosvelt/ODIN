@@ -1,0 +1,21 @@
+client_id,client_name,country,client_segment,risk_level
+C001,Alpha Capital,France,Private Banking,
+C002,Blue River AM,,Private Banking,High
+C003,Nova Trading,Germany,Institutional,Low
+C004,Orion Partners,UK,Private Banking,Low
+C005,Delta Finance,France,Institutional,Medium
+C006,Zenith Corp,France,Institutional,Medium
+C007,Helios Fund,France,Private Banking,Low
+C008,Atlas Group,Italy,Institutional,Medium
+C009,SilverStone,Germany,Private Banking,Low
+C010,GreenBridge,Germany,Private Banking,High
+C011,NorthBank,France,Corporate,Low
+C012,Apex Invest,,Private Banking,Medium
+C013,Meridian SA,Spain,Corporate,Low
+C014,Cobalt Holding,France,Private Banking,Medium
+C015,Union Equity,France,Private Banking,Medium
+C016,Prime Assets,France,Corporate,Low
+C017,Oceanic Corp,France,Corporate,
+C018,Victor Capital,UK,Private Banking,High
+C019,Terra Invest,UK,Institutional,High
+C020,Lumen Partners,France,Corporate,High

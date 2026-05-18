@@ -1,0 +1,78 @@
+transaction_id,trade_date,settlement_date,client_id,product_id,trader_id,desk,amount,currency,status,regulatory_flag,client_name,country,client_segment,risk_level,asset_class,product_name,market
+TRX00003,2026-01-04,2026-04-05,C015,P008,T007,London,131947.28,USD,VALIDATED,OK,Union Equity,France,Private Banking,Medium,Fixed Income,Repo,Money Market
+TRX00004,2026-02-05,2026-04-05,C008,P006,T002,Paris,43115.68,USD,VALIDATED,OK,Atlas Group,Italy,Institutional,Medium,Equity,ETF,ETF Market
+TRX00005,2026-02-01,2026-02-05,C014,P004,T003,Paris,51408.46,EUR,VALIDATED,OK,Cobalt Holding,France,Private Banking,Medium,Derivatives,Option,Derivatives Market
+TRX00007,2026-01-18,2026-01-25,C016,P005,T001,Frankfurt,62328.32,GBP,VALIDATED,REVIEW,Prime Assets,France,Corporate,Low,Fixed Income,Corporate Bond,Bond Market
+TRX00008,2026-01-14,2026-03-08,C013,P008,T008,London,83561.82,USD,FAILED,REVIEW,Meridian SA,Spain,Corporate,Low,Fixed Income,Repo,Money Market
+TRX00010,2026-03-11,2026-03-24,C015,P007,T004,Frankfurt,6503.13,EUR,FAILED,OK,Union Equity,France,Private Banking,Medium,Commodities,Gold Swap,Commodities
+TRX00011,2026-01-12,2026-02-10,C013,P001,T002,London,11534.14,EUR,VALIDATED,OK,Meridian SA,Spain,Corporate,Low,Equity,Stock,Euronext
+TRX00012,2026-03-17,2026-03-25,C009,P001,T007,Frankfurt,25712.96,GBP,VALIDATED,OK,SilverStone,Germany,Private Banking,Low,Equity,Stock,Euronext
+TRX00013,2026-02-24,2026-03-08,C015,P003,T001,Paris,2070.73,EUR,VALIDATED,OK,Union Equity,France,Private Banking,Medium,FX,FX Spot,FX Market
+TRX00014,2026-01-05,2026-03-21,C013,P003,T004,Paris,84349.65,EUR,PENDING,OK,Meridian SA,Spain,Corporate,Low,FX,FX Spot,FX Market
+TRX00015,2026-01-04,2026-01-28,C001,P008,T005,Paris,4036.98,EUR,PENDING,OK,Alpha Capital,France,Private Banking,Low,Fixed Income,Repo,Money Market
+TRX00016,2026-01-12,2026-01-22,unknown,P008,T004,Frankfurt,48976.38,EUR,VALIDATED,OK,,,,,Fixed Income,Repo,Money Market
+TRX00017,2026-01-28,2026-02-19,C009,P003,T001,Frankfurt,22741.1,GBP,VALIDATED,OK,SilverStone,Germany,Private Banking,Low,FX,FX Spot,FX Market
+TRX00019,2026-03-06,2026-03-13,C012,P008,T008,Frankfurt,16782.3,USD,VALIDATED,OK,Apex Invest,unknown,Private Banking,Medium,Fixed Income,Repo,Money Market
+TRX00022,2026-03-13,2026-03-20,C019,P001,T006,London,15426.14,EUR,VALIDATED,OK,Terra Invest,UK,Institutional,High,Equity,Stock,Euronext
+TRX00023,2026-01-26,2026-02-13,C017,P008,T004,Frankfurt,10968.29,EUR,VALIDATED,OK,Oceanic Corp,France,Corporate,Low,Fixed Income,Repo,Money Market
+TRX00028,2026-01-29,2026-02-11,C005,P004,T002,London,6800000.0,GBP,VALIDATED,OK,Delta Finance,France,Institutional,Medium,Derivatives,Option,Derivatives Market
+TRX00032,2026-01-01,2026-03-16,C007,P006,T007,Frankfurt,131813.61,USD,CANCELLED,OK,Helios Fund,France,Private Banking,Low,Equity,ETF,ETF Market
+TRX00035,2026-02-24,2026-04-06,C012,P006,T001,London,7146.58,EUR,PENDING,OK,Apex Invest,unknown,Private Banking,Medium,Equity,ETF,ETF Market
+TRX00036,2026-02-13,2026-03-06,C002,P001,T002,Paris,12441.52,EUR,VALIDATED,OK,Blue River AM,unknown,Private Banking,High,Equity,Stock,Euronext
+TRX00041,2026-01-14,2026-03-28,C012,P008,T002,London,-1500.0,EUR,VALIDATED,OK,Apex Invest,unknown,Private Banking,Medium,Fixed Income,Repo,Money Market
+TRX00042,2026-01-12,2026-03-04,C008,P006,T002,Frankfurt,53085.53,USD,FAILED,OK,Atlas Group,Italy,Institutional,Medium,Equity,ETF,ETF Market
+TRX00043,2026-02-18,2026-03-14,C003,P002,T006,Paris,23794.54,EUR,VALIDATED,OK,Nova Trading,Germany,Institutional,Low,Fixed Income,Government Bond,Bond Market
+TRX00044,2026-01-13,2026-01-24,C001,P002,T001,Frankfurt,51477.15,USD,VALIDATED,OK,Alpha Capital,France,Private Banking,Low,Fixed Income,Government Bond,Bond Market
+TRX00046,2026-02-14,2026-03-11,C005,P003,T002,Paris,31290.82,EUR,VALIDATED,OK,Delta Finance,France,Institutional,Medium,FX,FX Spot,FX Market
+TRX00047,2026-03-19,2026-03-21,C015,P008,T006,London,7850.0,EUR,PENDING,OK,Union Equity,France,Private Banking,Medium,Fixed Income,Repo,Money Market
+TRX00048,2026-02-03,2026-02-26,unknown,P005,T007,Paris,32519.17,GBP,VALIDATED,OK,,,,,Fixed Income,Corporate Bond,Bond Market
+TRX00049,2026-01-06,2026-01-30,C003,P001,T006,Frankfurt,109053.8,EUR,VALIDATED,OK,Nova Trading,Germany,Institutional,Low,Equity,Stock,Euronext
+TRX00050,2026-02-28,2026-03-13,C001,P004,T003,Paris,17198.41,USD,FAILED,OK,Alpha Capital,France,Private Banking,Low,Derivatives,Option,Derivatives Market
+TRX00052,2026-01-16,2026-04-01,C014,P004,T005,Paris,26535.06,EUR,VALIDATED,OK,Cobalt Holding,France,Private Banking,Medium,Derivatives,Option,Derivatives Market
+TRX00056,2026-02-07,2026-02-23,C015,P008,T004,Paris,18490.07,USD,VALIDATED,OK,Union Equity,France,Private Banking,Medium,Fixed Income,Repo,Money Market
+TRX00057,2026-03-22,2026-03-29,C010,P004,T004,Paris,13438.16,EUR,VALIDATED,OK,GreenBridge,Germany,Private Banking,High,Derivatives,Option,Derivatives Market
+TRX00058,2026-03-21,2026-03-27,C013,P008,T004,Frankfurt,30027.23,EUR,VALIDATED,OK,Meridian SA,Spain,Corporate,Low,Fixed Income,Repo,Money Market
+TRX00059,2026-02-16,2026-02-19,C019,P008,T005,Paris,37890.55,EUR,FAILED,OK,Terra Invest,UK,Institutional,High,Fixed Income,Repo,Money Market
+TRX00061,2026-01-25,2026-03-10,C017,P007,T004,London,37032.0,EUR,PENDING,OK,Oceanic Corp,France,Corporate,Low,Commodities,Gold Swap,Commodities
+TRX00062,2026-01-09,2026-03-01,C020,P003,T006,Paris,32639.49,USD,VALIDATED,OK,Lumen Partners,France,Corporate,High,FX,FX Spot,FX Market
+TRX00063,2026-01-06,2026-01-18,C004,P001,T005,Frankfurt,132739.38,USD,PENDING,OK,Orion Partners,UK,Private Banking,Low,Equity,Stock,Euronext
+TRX00065,2026-01-30,2026-01-31,unknown,P001,T004,London,14125.33,GBP,PENDING,OK,,,,,Equity,Stock,Euronext
+TRX00067,2026-01-11,2026-02-15,C015,P004,T007,Paris,12840.78,EUR,VALIDATED,OK,Union Equity,France,Private Banking,Medium,Derivatives,Option,Derivatives Market
+TRX00069,2026-01-13,2026-03-19,C004,P003,T007,Paris,11515.85,GBP,VALIDATED,REVIEW,Orion Partners,UK,Private Banking,Low,FX,FX Spot,FX Market
+TRX00070,2026-02-18,2026-03-14,C013,P006,T008,Frankfurt,10548.67,EUR,VALIDATED,OK,Meridian SA,Spain,Corporate,Low,Equity,ETF,ETF Market
+TRX00072,2026-02-28,2026-03-19,C019,P006,T008,Frankfurt,20787.31,GBP,VALIDATED,OK,Terra Invest,UK,Institutional,High,Equity,ETF,ETF Market
+TRX00077,2026-02-15,2026-03-24,C012,P005,T006,London,15317.35,USD,FAILED,OK,Apex Invest,unknown,Private Banking,Medium,Fixed Income,Corporate Bond,Bond Market
+TRX00084,2026-01-10,2026-03-09,C020,P005,T002,Paris,60033.15,EUR,VALIDATED,OK,Lumen Partners,France,Corporate,High,Fixed Income,Corporate Bond,Bond Market
+TRX00087,2026-01-22,2026-03-29,C003,P004,T005,Paris,61288.81,EUR,VALIDATED,OK,Nova Trading,Germany,Institutional,Low,Derivatives,Option,Derivatives Market
+TRX00092,2026-02-18,2026-04-05,C005,P004,T007,London,191243.64,EUR,PENDING,OK,Delta Finance,France,Institutional,Medium,Derivatives,Option,Derivatives Market
+TRX00093,2026-02-04,2026-03-17,C001,P005,T001,Frankfurt,20676.61,USD,VALIDATED,OK,Alpha Capital,France,Private Banking,Low,Fixed Income,Corporate Bond,Bond Market
+TRX00097,2026-01-29,2026-03-04,C015,P003,T002,Paris,22144.17,EUR,VALIDATED,OK,Union Equity,France,Private Banking,Medium,FX,FX Spot,FX Market
+TRX00100,2026-01-08,2026-01-15,C017,P008,T007,Paris,48344.4,EUR,VALIDATED,OK,Oceanic Corp,France,Corporate,Low,Fixed Income,Repo,Money Market
+TRX00102,2026-01-05,2026-03-28,C020,P004,T008,Paris,89851.65,USD,VALIDATED,OK,Lumen Partners,France,Corporate,High,Derivatives,Option,Derivatives Market
+TRX00103,2026-02-10,2026-02-27,C012,P004,T006,Frankfurt,39166.93,USD,FAILED,REVIEW,Apex Invest,unknown,Private Banking,Medium,Derivatives,Option,Derivatives Market
+TRX00105,2026-02-04,2026-02-26,C002,P005,T008,Paris,43699.59,GBP,PENDING,OK,Blue River AM,unknown,Private Banking,High,Fixed Income,Corporate Bond,Bond Market
+TRX00106,2026-01-09,2026-02-24,C003,P006,T001,London,0.0,EUR,VALIDATED,OK,Nova Trading,Germany,Institutional,Low,Equity,ETF,ETF Market
+TRX00107,2026-01-28,2026-03-03,C017,P005,T008,London,279840.54,USD,CANCELLED,OK,Oceanic Corp,France,Corporate,Low,Fixed Income,Corporate Bond,Bond Market
+TRX00108,2026-03-14,2026-04-06,C005,P006,T005,Frankfurt,8938.7,USD,FAILED,REVIEW,Delta Finance,France,Institutional,Medium,Equity,ETF,ETF Market
+TRX00110,2026-01-28,2026-03-30,C017,P004,T001,Frankfurt,11932.78,USD,VALIDATED,OK,Oceanic Corp,France,Corporate,Low,Derivatives,Option,Derivatives Market
+TRX00111,2026-03-25,2026-03-27,C017,P001,T008,London,47109.3,USD,CANCELLED,OK,Oceanic Corp,France,Corporate,Low,Equity,Stock,Euronext
+TRX00112,2026-03-05,2026-03-26,C002,P005,T005,Paris,10806.16,USD,VALIDATED,BLOCKED,Blue River AM,unknown,Private Banking,High,Fixed Income,Corporate Bond,Bond Market
+TRX00117,2026-02-03,2026-02-15,C019,P005,T006,Frankfurt,6865.99,USD,FAILED,OK,Terra Invest,UK,Institutional,High,Fixed Income,Corporate Bond,Bond Market
+TRX00119,2026-02-01,2026-02-03,C012,P003,T007,Frankfurt,16264.86,EUR,VALIDATED,OK,Apex Invest,unknown,Private Banking,Medium,FX,FX Spot,FX Market
+TRX00122,2026-02-03,2026-03-12,C011,P004,T002,London,24915.27,USD,VALIDATED,REVIEW,NorthBank,France,Corporate,Low,Derivatives,Option,Derivatives Market
+TRX00128,2026-01-29,2026-03-03,C006,P001,T005,Paris,11864.7,EUR,PENDING,REVIEW,Zenith Corp,France,Institutional,Medium,Equity,Stock,Euronext
+TRX00129,2026-01-18,2026-02-03,C011,P008,T006,London,14396.81,USD,VALIDATED,REVIEW,NorthBank,France,Corporate,Low,Fixed Income,Repo,Money Market
+TRX00132,2026-01-12,2026-03-14,C001,P002,T007,Frankfurt,22087.75,USD,VALIDATED,OK,Alpha Capital,France,Private Banking,Low,Fixed Income,Government Bond,Bond Market
+TRX00133,2026-01-07,2026-01-15,C009,P001,T001,London,-25000.0,USD,FAILED,OK,SilverStone,Germany,Private Banking,Low,Equity,Stock,Euronext
+TRX00135,2026-01-20,2026-03-27,C016,P007,T006,Paris,32148.74,EUR,VALIDATED,OK,Prime Assets,France,Corporate,Low,Commodities,Gold Swap,Commodities
+TRX00141,2026-01-09,2026-02-24,C019,P008,T002,Paris,159648.44,EUR,VALIDATED,OK,Terra Invest,UK,Institutional,High,Fixed Income,Repo,Money Market
+TRX00142,2026-02-19,2026-03-06,C020,P002,T002,London,34630.14,EUR,VALIDATED,OK,Lumen Partners,France,Corporate,High,Fixed Income,Government Bond,Bond Market
+TRX00143,2026-02-18,2026-03-05,C007,P008,T008,Paris,40143.63,EUR,PENDING,OK,Helios Fund,France,Private Banking,Low,Fixed Income,Repo,Money Market
+TRX00151,2026-01-15,2026-02-05,C001,P002,T007,Paris,34888.81,USD,FAILED,REVIEW,Alpha Capital,France,Private Banking,Low,Fixed Income,Government Bond,Bond Market
+TRX00154,2026-02-04,2026-02-26,C010,P008,T006,Frankfurt,33080.18,EUR,VALIDATED,REVIEW,GreenBridge,Germany,Private Banking,High,Fixed Income,Repo,Money Market
+TRX00155,2026-03-24,2026-04-02,C003,P001,T005,London,18962.45,EUR,PENDING,OK,Nova Trading,Germany,Institutional,Low,Equity,Stock,Euronext
+TRX00156,2026-02-13,2026-04-06,C007,P001,T004,London,3259.41,USD,FAILED,OK,Helios Fund,France,Private Banking,Low,Equity,Stock,Euronext
+TRX00157,2026-01-15,2026-03-15,C016,P003,T002,Frankfurt,103063.32,GBP,VALIDATED,OK,Prime Assets,France,Corporate,Low,FX,FX Spot,FX Market
+TRX00158,2026-02-07,2026-03-28,C016,P006,T004,Frankfurt,7276.05,EUR,PENDING,OK,Prime Assets,France,Corporate,Low,Equity,ETF,ETF Market
+TRX00159,2026-02-25,2026-04-04,C020,P008,T007,London,352683.01,EUR,VALIDATED,OK,Lumen Partners,France,Corporate,High,Fixed Income,Repo,Money Market
+TRX00160,2026-01-21,2026-03-06,C017,P007,T002,Frankfurt,14414.4,EUR,PENDING,OK,Oceanic Corp,France,Corporate,Low,Commodities,Gold Swap,Commodities
